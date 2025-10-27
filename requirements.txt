@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+passlib[bcrypt_sha256]
+python-jose[cryptography]
+python-multipart
